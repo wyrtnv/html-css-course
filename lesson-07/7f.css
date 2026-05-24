@@ -1,0 +1,39 @@
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(100, 100, 100);
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+.text {
+    margin-bottom: 10px;
+}
+
+input {
+    width: 400px;
+    font-size: 16px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(100, 100, 100);
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.subtext {
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: rgb(10, 102, 194);
+    color: white;
+    border: none;
+    font-size: 20px;
+    width: 400px;
+    border-radius: 30px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    cursor: pointer;
+}

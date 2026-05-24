@@ -1,0 +1,6 @@
+.name, .email {
+    display: block;
+}
+.name {
+    margin-bottom: 5px;
+}

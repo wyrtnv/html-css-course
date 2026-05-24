@@ -1,0 +1,35 @@
+p {
+    font-family: Arail;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+input {
+    display: block;
+    background-color: rgb(240, 240, 240);
+    border: none;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    width: 400px;
+}
+
+.second {
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 15px 25px;
+    border: none;
+    font-size: 16px;
+}
+
+.now {
+    background-color: black;
+    color: white;
+    margin-right: 20px;
+}
+
+.later {
+    background-color: rgb(240, 240, 240);
+}

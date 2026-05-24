@@ -1,0 +1,11 @@
+.flex {
+    display: flex;
+    border: 1px solid gray;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+.all {
+    background-color: lightpink;
+}
